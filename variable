@@ -1,0 +1,6 @@
+public class variable{
+    public static void main(string []str){
+        int num=0;
+        system.out.println(num);
+    }
+}

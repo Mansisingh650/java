@@ -1,0 +1,17 @@
+import util.java.Scanner;
+public class relational{
+    public static void main(String[]str){
+        int a,b;
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter two numbers");
+        a=sc.nextInt();
+        b=sc.nextInt();
+        System.out.print("a>b is" + (a>b));
+        System.out.print("a<b is" + (a<b));
+        System.out.print("a==b is" + (a==b));
+        System.out.print("a!=b is" + (a!=b));
+        System.out.print("a>=b is" + (a>=b));
+        System.out.print("a<=b is" + (a<=b));
+
+    }
+}

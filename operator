@@ -1,0 +1,11 @@
+import.java.util.scanner;
+public class operator{
+    public static void main(string[]str){
+        int a;
+        int b;
+        scanner sc=new scanner(system.in);
+        system.out.print("Enter two numbers:");
+        a=sc.nextint();
+        b=sc.nextint();
+    }
+}
